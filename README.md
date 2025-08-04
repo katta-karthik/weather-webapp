@@ -115,14 +115,3 @@ Fetches weather data for a specified city.
 3. **RESTful Design**: Clean API structure following REST conventions
 4. **Environmental Configuration**: Secure API key management using environment variables
 
-## Future Enhancements
-
-- [ ] Add weather forecast (5-day)
-- [ ] Implement geolocation-based weather
-- [ ] Add unit conversion (Celsius/Fahrenheit)
-- [ ] Include more weather details (wind speed, pressure)
-- [ ] Add weather maps integration
-
-## Author
-
-Built for MLH Fellowship application - demonstrating full-stack web development capabilities.

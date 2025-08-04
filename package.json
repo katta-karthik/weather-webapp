@@ -1,0 +1,28 @@
+{
+  "name": "weather-dashboard",
+  "version": "1.0.0",
+  "description": "A modern weather dashboard with location history built with Node.js and vanilla JavaScript",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "weather",
+    "api",
+    "dashboard",
+    "javascript",
+    "node.js",
+    "express"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "node-fetch": "^3.3.2"
+  }
+}
